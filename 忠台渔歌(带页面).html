@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="format-detection" content="telephone=no">
+<title>忠台渔歌 · 庆丰版</title>
+<!-- 分享卡片信息：微信/QQ 抓取以下标签生成转发窗口 -->
+<meta name="description" content="江北水乡好风光，一支渔歌唱丰收。诚挚邀请您点开收听《忠台渔歌·庆丰版》。">
+<meta itemprop="name" content="忠台渔歌 · 庆丰版">
+<meta itemprop="description" content="江北水乡好风光，一支渔歌唱丰收。">
+<meta itemprop="image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YDNgbPlPOoF8Jixz47McjZDqnXd">
+<meta property="og:type" content="website">
+<meta property="og:title" content="忠台渔歌 · 庆丰版">
+<meta property="og:description" content="江北水乡好风光，一支渔歌唱丰收。诚挚邀请您点开收听。">
+<meta property="og:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YDNgbPlPOoF8Jixz47McjZDqnXd">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:site_name" content="忠台渔歌">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="忠台渔歌 · 庆丰版">
+<meta name="twitter:description" content="江北水乡好风光，一支渔歌唱丰收。">
+<meta name="twitter:image" content="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YDNgbPlPOoF8Jixz47McjZDqnXd">
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Serif+SC:wght@400;600;700;900&display=swap">
+<style>
+  :root{
+    --ink:#1e4c43;
+    --ink-soft:#4a7268;
+    --paper:#f7f2e4;
+    --card:rgba(253,250,242,.80);
+    --green:#2f6b5e;
+    --green-2:#5b9a8a;
+    --gold:#c2a165;
+    --line:rgba(30,76,67,.16);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    font-family:"Noto Serif SC","Songti SC","STSong","SimSun",serif;
+    color:var(--ink);
+    background:#dfe9e1;
+    display:flex;justify-content:center;
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  .card{
+    position:relative;width:100%;max-width:520px;
+    background:
+      radial-gradient(130% 55% at 50% -12%, rgba(123,178,163,.42), transparent 62%),
+      radial-gradient(100% 40% at 50% 105%, rgba(194,161,101,.20), transparent 65%),
+      linear-gradient(180deg,#f4efdd 0%,#f8f4e7 40%,#eef3ea 100%);
+    overflow:hidden;
+    box-shadow:0 0 44px rgba(30,76,67,.16);
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  /* 装饰背景 */
+  .bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;}
+  .bg svg{width:100%;height:100%;display:block;}
+  .bamboo{
+    position:absolute;top:-5%;width:120px;height:120%;opacity:.16;pointer-events:none;
+  }
+  .bamboo.l{left:-38px;}
+  .bamboo.r{right:-38px;transform:scaleX(-1);}
+  .bamboo svg{width:100%;height:100%;}
+
+  .wrap{position:relative;z-index:3;padding:40px 22px 96px;}
+
+  /* ===== 顶部 ===== */
+  .head{text-align:center;margin-bottom:6px;}
+  .seal{
+    display:inline-block;font-size:12px;letter-spacing:.5em;text-indent:.5em;
+    color:var(--gold);border:1px solid var(--line);
+    padding:7px 16px 7px 20px;margin-bottom:26px;border-radius:2px;
+    background:rgba(255,255,255,.35);
+  }
+  .title{
+    font-size:44px;font-weight:900;letter-spacing:.16em;text-indent:.16em;
+    line-height:1.24;color:var(--ink);
+    text-shadow:0 2px 0 rgba(255,255,255,.5);
+  }
+  .sub{
+    margin-top:12px;font-size:14px;letter-spacing:.62em;text-indent:.62em;color:var(--ink-soft);
+  }
+  .divider{display:flex;align-items:center;justify-content:center;gap:10px;margin:26px 0 4px;}
+  .divider .line{width:56px;height:1px;background:linear-gradient(90deg,transparent,var(--line));}
+  .divider .line.r{background:linear-gradient(270deg,transparent,var(--line));}
+  .divider .diamond{width:6px;height:6px;background:var(--gold);transform:rotate(45deg);}
+
+  /* ===== 封面插画 ===== */
+  .hero{
+    margin:-10px 0 14px;border-radius:14px;overflow:hidden;
+    border:1px solid var(--line);
+    box-shadow:0 10px 24px rgba(30,76,67,.14);
+    background:#f2eee0;
+  }
+  .hero img{display:block;width:100%;height:auto;}
+  .sub-line{
+    text-align:center;font-size:14px;letter-spacing:.62em;text-indent:.62em;
+    color:var(--ink-soft);margin:0 0 4px;
+  }
+  .ly.gap{margin-top:20px;}
+
+  /* ===== 引子 ===== */
+  .intro{
+    text-align:center;margin:22px 0 10px;
+    font-size:19px;line-height:2.2;letter-spacing:.14em;color:var(--green);
+  }
+  .intro span{display:block;}
+
+  /* ===== 段落卡 ===== */
+  .verse{
+    position:relative;
+    background:var(--card);
+    border:1px solid var(--line);
+    border-radius:16px;
+    padding:24px 20px 20px;
+    margin:20px 0;
+    box-shadow:0 8px 22px rgba(30,76,67,.07);
+    -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);
+  }
+  .verse::after{
+    content:"";position:absolute;inset:5px;border:1px solid rgba(194,161,101,.24);
+    border-radius:12px;pointer-events:none;
+  }
+  .verse .vt{
+    font-size:12px;letter-spacing:.42em;text-indent:.42em;color:var(--green);
+    text-align:center;margin-bottom:16px;position:relative;
+  }
+  .verse .vt::before,.verse .vt::after{
+    content:"";position:absolute;top:50%;width:26px;height:1px;background:var(--line);
+  }
+  .verse .vt::before{left:6px;}
+  .verse .vt::after{right:6px;}
+
+  .ly{font-size:19px;line-height:2.15;letter-spacing:.08em;text-align:center;color:var(--ink);}
+  .ly + .ly{margin-top:11px;}
+  .ly .ho{
+    color:var(--gold);font-size:15px;letter-spacing:.18em;
+    display:block;margin-top:-2px;margin-bottom:2px;
+  }
+  .ly .ho-inline{color:var(--gold);font-size:15px;margin-left:8px;letter-spacing:.14em;}
+  .ly.hi{
+    font-size:21px;font-weight:700;color:var(--green);letter-spacing:.14em;margin-top:8px;
+  }
+
+  /* ===== 结尾 ===== */
+  .end{
+    text-align:center;margin:30px 0 4px;
+    font-size:17px;letter-spacing:.24em;color:var(--gold);
+  }
+  .bless{
+    text-align:center;margin-top:34px;
+    font-size:13px;letter-spacing:.34em;text-indent:.34em;color:var(--ink-soft);opacity:.9;
+  }
+  .bless b{display:block;font-size:15px;letter-spacing:.3em;text-indent:.3em;color:var(--green);font-weight:600;margin-bottom:8px;}
+
+  /* ===== 音频条 ===== */
+  .audio-bar{
+    position:fixed;left:50%;transform:translateX(-50%);
+    bottom:calc(16px + env(safe-area-inset-bottom));
+    display:flex;align-items:center;gap:11px;
+    background:rgba(30,76,67,.93);
+    color:#f7f2e4;border-radius:999px;padding:9px 18px 9px 10px;
+    box-shadow:0 10px 26px rgba(30,76,67,.34);
+    z-index:20;white-space:nowrap;
+  }
+  .audio-bar .btn{
+    width:36px;height:36px;border-radius:50%;border:none;cursor:pointer;flex:none;
+    background:linear-gradient(160deg,#d8bb82,#c2a165);color:#1e4c43;
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.18);
+  }
+  .audio-bar .btn svg{width:16px;height:16px;}
+  .audio-bar .txt{display:flex;flex-direction:column;gap:1px;}
+  .audio-bar .t1{font-size:13px;letter-spacing:.1em;}
+  .audio-bar .t2{font-size:10px;opacity:.72;letter-spacing:.06em;}
+  .audio-bar .t2.pulse{opacity:1;color:#f0d9a8;animation:hintPulse 1.5s ease-in-out infinite;}
+  @keyframes hintPulse{0%,100%{opacity:.55;}50%{opacity:1;}}
+  .eq{display:flex;align-items:flex-end;gap:2.5px;height:15px;margin-left:2px;}
+  .eq i{width:2.5px;height:4px;border-radius:2px;background:var(--gold);}
+  .audio-bar.on .eq i{animation:eq .95s ease-in-out infinite;}
+  .audio-bar.on .eq i:nth-child(2){animation-delay:.14s;}
+  .audio-bar.on .eq i:nth-child(3){animation-delay:.28s;}
+  .audio-bar.on .eq i:nth-child(4){animation-delay:.42s;}
+  @keyframes eq{0%,100%{height:4px;}50%{height:15px;}}
+
+  /* ===== 下滑状态按钮 ===== */
+  .scroll-ctl{
+    position:fixed;left:50%;transform:translateX(-50%);
+    bottom:calc(74px + env(safe-area-inset-bottom));
+    display:flex;align-items:center;gap:7px;
+    padding:7px 15px;border-radius:999px;cursor:pointer;
+    background:rgba(253,250,242,.94);
+    border:1px solid rgba(30,76,67,.22);
+    color:var(--ink);font-size:12px;letter-spacing:.12em;
+    box-shadow:0 6px 18px rgba(30,76,67,.16);
+    z-index:19;white-space:nowrap;
+    transition:background .25s,border-color .25s,opacity .25s;
+    -webkit-tap-highlight-color:transparent;
+  }
+  .scroll-ctl .dot{
+    width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none;
+    animation:dotPulse 1.6s ease-in-out infinite;
+  }
+  .scroll-ctl.off{background:rgba(30,76,67,.92);color:#f7f2e4;border-color:transparent;}
+  .scroll-ctl.off .dot{background:var(--gold);animation:none;}
+  .scroll-ctl.done{opacity:.55;cursor:default;}
+  .scroll-ctl.done .dot{display:none;}
+  @keyframes dotPulse{0%,100%{opacity:.35;transform:scale(.85);}50%{opacity:1;transform:scale(1.15);}}
+
+  /* 入场动画 */
+  .fade{opacity:0;transform:translateY(18px);transition:opacity .9s ease,transform .9s ease;}
+  .fade.in{opacity:1;transform:none;}
+
+  /* ===== 进入封面页 ===== */
+  .gate{
+    position:fixed;inset:0;z-index:100;
+    display:flex;align-items:center;justify-content:center;
+    background:
+      radial-gradient(120% 55% at 50% 0%, rgba(123,178,163,.55), transparent 60%),
+      radial-gradient(120% 45% at 50% 108%, rgba(194,161,101,.28), transparent 62%),
+      linear-gradient(180deg,#eef3ea 0%,#f8f4e7 52%,#e9f0e6 100%);
+    transition:opacity .7s ease,transform .7s ease;
+    -webkit-tap-highlight-color:transparent;
+    cursor:pointer;
+  }
+  .gate.out{opacity:0;transform:scale(1.06);pointer-events:none;}
+  .gate .glow{
+    position:absolute;left:50%;top:46%;width:min(78vw,380px);height:min(78vw,380px);
+    transform:translate(-50%,-50%);border-radius:50%;
+    background:radial-gradient(circle,rgba(194,161,101,.22),transparent 68%);
+    animation:breathe 5.5s ease-in-out infinite;
+  }
+  @keyframes breathe{0%,100%{opacity:.5;transform:translate(-50%,-50%) scale(.92);}50%{opacity:1;transform:translate(-50%,-50%) scale(1.06);}}
+  .gate .gtn{
+    position:relative;z-index:2;text-align:center;padding:0 30px;
+    animation:gateIn 1.2s ease both;
+  }
+  @keyframes gateIn{from{opacity:0;transform:translateY(16px);}to{opacity:1;transform:none;}}
+  .gate .g-seal{
+    display:inline-block;font-size:11px;letter-spacing:.34em;text-indent:.34em;
+    color:#8a6f3d;border:1px solid rgba(194,161,101,.6);border-radius:3px;
+    padding:4px 8px;margin-bottom:22px;
+  }
+  .gate .g-title{
+    font-size:clamp(44px,15vw,64px);font-weight:900;letter-spacing:.14em;text-indent:.14em;
+    color:#1e4c43;margin:0 0 12px;line-height:1.2;
+    text-shadow:0 2px 0 rgba(255,255,255,.6);
+  }
+  .gate .g-sub{font-size:15px;letter-spacing:.6em;text-indent:.6em;color:#4a7268;margin-bottom:26px;}
+  .gate .g-rule{display:flex;align-items:center;justify-content:center;gap:10px;margin-bottom:34px;}
+  .gate .g-rule i{display:block;height:1px;width:64px;background:linear-gradient(90deg,transparent,rgba(194,161,101,.85));}
+  .gate .g-rule i.r{background:linear-gradient(270deg,transparent,rgba(194,161,101,.85));}
+  .gate .g-rule b{width:6px;height:6px;transform:rotate(45deg);background:#c2a165;display:block;}
+  .gate .g-hint{
+    display:inline-flex;align-items:center;gap:9px;
+    font-size:13px;letter-spacing:.24em;text-indent:.24em;color:#1e4c43;
+    border:1px solid rgba(30,76,67,.28);border-radius:999px;
+    padding:11px 22px;background:rgba(253,250,242,.7);
+    animation:hintFloat 2.4s ease-in-out infinite;
+  }
+  @keyframes hintFloat{0%,100%{transform:translateY(0);}50%{transform:translateY(-5px);}}
+  .gate .g-hint .ring{
+    width:7px;height:7px;border-radius:50%;background:#c2a165;display:block;
+    box-shadow:0 0 0 0 rgba(194,161,101,.7);animation:ring 1.8s ease-out infinite;
+  }
+  @keyframes ring{0%{box-shadow:0 0 0 0 rgba(194,161,101,.7);}100%{box-shadow:0 0 0 12px rgba(194,161,101,0);}}
+  .gate .g-foot{
+    position:absolute;bottom:calc(28px + env(safe-area-inset-bottom));left:0;right:0;
+    text-align:center;font-size:10.5px;letter-spacing:.28em;color:rgba(30,76,67,.5);
+  }
+
+  @media (max-width:360px){
+    .title{font-size:37px;}
+    .ly{font-size:17px;}
+  }
+</style>
+</head>
+<body>
+<div class="gate" id="gate" role="button" tabindex="0" aria-label="轻触进入，聆听忠台渔歌">
+  <div class="glow" aria-hidden="true"></div>
+  <div class="gtn">
+    <div class="g-seal">水乡渔歌</div>
+    <h1 class="g-title">忠台渔歌</h1>
+    <div class="g-sub">庆 丰 版</div>
+    <div class="g-rule"><i></i><b></b><i class="r"></i></div>
+    <div class="g-hint"><span class="ring"></span>轻触进入 · 聆听渔歌</div>
+  </div>
+  <div class="g-foot">江 北 水 乡 · 渔 歌 传 情</div>
+</div>
+
+<div class="card">
+  <div class="bg" aria-hidden="true">
+    <svg viewBox="0 0 520 1200" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="gMtn" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#8fc0b0" stop-opacity=".50"/>
+          <stop offset="1" stop-color="#8fc0b0" stop-opacity="0"/>
+        </linearGradient>
+        <linearGradient id="gWater" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#5b9a8a" stop-opacity=".28"/>
+          <stop offset="1" stop-color="#5b9a8a" stop-opacity="0"/>
+        </linearGradient>
+      </defs>
+      <!-- 远山 -->
+      <path d="M0,250 L80,190 L150,245 L235,175 L320,248 L405,196 L470,250 L520,215 L520,330 L0,330 Z" fill="url(#gMtn)"/>
+      <path d="M0,300 L95,255 L185,305 L290,250 L385,308 L470,268 L520,300 L520,360 L0,360 Z" fill="#7fb2a3" opacity=".16"/>
+      <!-- 水波 -->
+      <g fill="none" stroke="#5b9a8a" stroke-opacity=".26" stroke-width="1.3">
+        <path d="M0,1000 q26,-11 52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0"/>
+        <path d="M30,1030 q26,-11 52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0"/>
+        <path d="M-10,1062 q26,-11 52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0"/>
+        <path d="M50,1096 q26,-11 52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0"/>
+        <path d="M10,1130 q26,-11 52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0 t52,0"/>
+      </g>
+      <rect x="0" y="960" width="520" height="240" fill="url(#gWater)"/>
+      <!-- 渔船 -->
+      <g opacity=".45" fill="#1e4c43">
+        <path d="M228,1046 q34,18 68,0 l-9,20 q-25,9 -50,0 Z"/>
+        <rect x="259" y="1010" width="3" height="36" rx="1"/>
+        <path d="M262,1012 l30,26 -30,0 Z" fill="#c2a165" opacity=".85"/>
+      </g>
+      <!-- 芦苇 -->
+      <g stroke="#2f6b5e" stroke-width="1.8" fill="#2f6b5e" opacity=".38" stroke-linecap="round">
+        <path d="M26,1040 q-7,-78 4,-134" fill="none"/>
+        <path d="M48,1046 q3,-66 -5,-118" fill="none"/>
+        <path d="M472,1040 q7,-78 -4,-134" fill="none"/>
+        <path d="M450,1046 q-3,-66 5,-118" fill="none"/>
+        <ellipse cx="31" cy="900" rx="3.6" ry="13"/>
+        <ellipse cx="43" cy="928" rx="3.2" ry="11"/>
+        <ellipse cx="467" cy="900" rx="3.6" ry="13"/>
+        <ellipse cx="455" cy="928" rx="3.2" ry="11"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="wrap">
+    <header class="head fade">
+      <div class="seal">水乡渔歌</div>
+      <h1 class="title">忠台渔歌</h1>
+      <div class="sub">庆 丰 版</div>
+      <div class="divider"><span class="line"></span><span class="diamond"></span><span class="line r"></span></div>
+    </header>
+
+    <div class="intro fade">
+      <span>哎——哟嗬——</span>
+      <span>哎—— 嘿嗬——嘿嗬——</span>
+    </div>
+
+    <section class="verse fade">
+      <p class="ly">四月芦苇青又青<span class="ho-inline">嘿嗬</span></p>
+      <p class="ly">船桨托着天兵行<span class="ho-inline">嘿嗬</span></p>
+      <p class="ly">莫问灯火何处亮</p>
+      <p class="ly">红星照在浪尖里</p>
+
+      <p class="ly gap">五月河湾水长长<span class="ho-inline">嘿嗬</span></p>
+      <p class="ly">撒开渔网罩斜阳<span class="ho-inline">嘿嗬</span></p>
+      <p class="ly">网住一舱银鳞亮</p>
+      <p class="ly">鱼跃船头笑满舱</p>
+
+      <p class="ly gap">炊烟袅袅绕东乡</p>
+      <p class="ly">晒场金黄谷满仓</p>
+      <p class="ly">人勤年丰心踏实</p>
+      <p class="ly hi">江北水乡好风光</p>
+      <p class="ly"><span class="ho">嘿嗬 嘿嗬</span></p>
+      <p class="ly hi">江北水乡好风光</p>
+    </section>
+
+    <p class="end fade">嘿嗬——哎——</p>
+
+    <div class="bless fade">
+      <b>愿 岁 岁 丰 收</b>
+      江 北 水 乡 · 渔 歌 传 情
+    </div>
+  </div>
+</div>
+
+<div class="audio-bar" id="bar">
+  <button class="btn" id="playBtn" aria-label="播放或暂停渔歌">
+    <svg id="iconPlay" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+    <svg id="iconPause" viewBox="0 0 24 24" fill="currentColor" style="display:none"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+  </button>
+  <div class="txt">
+    <span class="t1">忠台渔歌 · 庆丰版</span>
+    <span class="t2" id="hint">点击播放</span>
+  </div>
+  <div class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+</div>
+
+<div class="scroll-ctl" id="scrollCtl" role="button" tabindex="0">
+  <span class="dot" aria-hidden="true"></span><span id="scrollTxt">自动下滑中</span>
+</div>
+
+<audio id="bgm" loop preload="auto" playsinline webkit-playsinline muted autoplay src="https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/Mm0zbmzI3oUbewxokbBc872mnZc"></audio>
+
+<script>
+(function(){
+  var audio = document.getElementById('bgm');
+  var bar   = document.getElementById('bar');
+  var btn   = document.getElementById('playBtn');
+  var iP    = document.getElementById('iconPlay');
+  var iPa   = document.getElementById('iconPause');
+  var hint  = document.getElementById('hint');
+  var muted = false;
+  var gateOpen = true;   /* 封面页未进入前不自动下滑 */
+
+  function render(){
+    var playing = !audio.paused && !audio.ended;
+    iP.style.display  = playing ? 'none' : 'block';
+    iPa.style.display = playing ? 'block' : 'none';
+    bar.classList.toggle('on', playing);
+    hint.textContent = playing ? (muted ? '轻触开启声音' : '播放中') : '点击播放';
+    hint.classList.toggle('pulse', playing && muted);
+  }
+  function tryPlay(){
+    if(muted){ audio.muted = false; muted = false; }
+    var p = audio.play();
+    if(p && p.then){
+      p.then(function(){ render(); }).catch(function(){
+        /* 被浏览器拦截：先静音自动播放，再用轻触解锁声音 */
+        audio.muted = true; muted = true;
+        var q = audio.play();
+        if(q && q.catch){ q.catch(function(){}); }
+        render();
+      });
+    } else {
+      setTimeout(render, 80);
+    }
+  }
+  function toggle(){
+    if(audio.paused){ tryPlay(); }
+    else if(muted){ tryPlay(); }
+    else { audio.pause(); render(); }
+    setTimeout(render, 60);
+  }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); window.__userPaused = !audio.paused && !muted; tryPlay(); });
+  audio.addEventListener('play', render);
+  audio.addEventListener('pause', render);
+  audio.addEventListener('ended', render);
+
+  /* 微信内自动播放：WeixinJSBridge 就绪后立刻播放（Android 多数可绕过限制） */
+  function wechatAuto(){
+    if(typeof WeixinJSBridge !== 'undefined'){
+      WeixinJSBridge.invoke('getNetworkType', {}, function(){ tryPlay(); });
+    }
+  }
+  if(typeof WeixinJSBridge === 'undefined'){
+    document.addEventListener('WeixinJSBridgeReady', wechatAuto, false);
+  } else {
+    wechatAuto();
+  }
+  /* 立即尝试（iOS 等需静音兜底） */
+  tryPlay();
+  window.addEventListener('load', tryPlay);
+  audio.addEventListener('canplay', function(){ tryPlay(); });
+  document.addEventListener('visibilitychange', function(){
+    if(!document.hidden && audio.paused){ tryPlay(); }
+  });
+
+  /* 进页面后前 12 秒反复尝试"带声音"播放：
+     浏览器/微信一旦放行（有的安卓壳、有站内互动记录的浏览器会放行），立刻切到有声播放 */
+  var tries = 0;
+  var retry = setInterval(function(){
+    tries++;
+    if(window.__userPaused || (!muted && !audio.paused && audio.currentTime > 0.3) || tries > 20){
+      clearInterval(retry); return;
+    }
+    tryPlay();
+  }, 600);
+  window.addEventListener('focus', function(){ if(audio.muted || audio.paused){ tryPlay(); } });
+  /* 微信内被切回前台时再试一次出声 */
+  document.addEventListener('visibilitychange', function(){
+    if(!document.hidden && audio.muted){ tryPlay(); }
+  });
+
+  /* 任意交互：解锁声音并继续播放 */
+  function unlock(){
+    if(document.hidden) return;
+    if(muted || audio.paused){ tryPlay(); }
+  }
+  ['pointerdown','touchstart','touchend','click','keydown','scroll'].forEach(function(ev){
+    document.addEventListener(ev, unlock, {passive:true});
+  });
+
+  /* ===== 入场与滚动显现 ===== */
+  var fades = [].slice.call(document.querySelectorAll('.fade'));
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.12}) : null;
+  fades.forEach(function(el,i){
+    if(io){ io.observe(el); }
+    else { setTimeout(function(){ el.classList.add('in'); }, 120*i); }
+  });
+  // 首屏元素立即显现
+  setTimeout(function(){
+    fades.slice(0,2).forEach(function(el){ el.classList.add('in'); });
+  }, 80);
+
+  /* ===== 自动向下缓滑：位置跟着歌曲进度走 ===== */
+  var holdUntil = 0, DUR = 0, lastT = Date.now(), vt = 0, rebasePending = false, lastAT = 0;
+  var autoOn = true, ctl = document.getElementById('scrollCtl'), ctlTxt = document.getElementById('scrollTxt');
+  var ctlState = '';
+  function hold(){
+    holdUntil = Date.now() + 5000; rebasePending = true;
+    paintCtl();
+  }
+  ['touchstart','touchmove','wheel','pointerdown','keydown','mousedown'].forEach(function(ev){
+    window.addEventListener(ev, function(e){
+      if(ctl && e.target && ctl.contains(e.target)) return;   /* 点状态按钮不算手动滑动 */
+      hold();
+    }, {passive:true});
+  });
+  function paintCtl(){
+    var max = maxScroll();
+    var atEnd = window.pageYOffset >= max - 3;
+    var running = autoOn && Date.now() >= holdUntil;
+    var key = atEnd ? 'done' : (running ? 'on' : 'off');
+    if(key === ctlState) return;
+    ctlState = key;
+    ctl.classList.toggle('done', key === 'done');
+    ctl.classList.toggle('off', key === 'off');
+    ctlTxt.textContent = key === 'done' ? '已滑到底' : (key === 'on' ? '自动下滑中' : '继续下滑');
+  }
+  function resume(){
+    autoOn = true; holdUntil = 0; rebasePending = true;
+    window.__rebase = window.pageYOffset - curY();
+    paintCtl();
+  }
+  ctl.addEventListener('click', function(e){
+    e.stopPropagation();
+    if(window.pageYOffset >= maxScroll() - 3){ return; }
+    if(autoOn){ autoOn = false; }  /* 自动下滑中 → 点一下暂停 */
+    else { resume(); }             /* 继续下滑 → 点一下恢复 */
+    paintCtl();
+  });
+  ctl.addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); ctl.click(); } });
+  function maxScroll(){
+    return Math.max(document.documentElement.scrollHeight, document.body.scrollHeight,
+                    document.documentElement.offsetHeight, document.body.offsetHeight) - window.innerHeight;
+  }
+  function syncDur(){
+    if(isFinite(audio.duration) && audio.duration > 5){ DUR = audio.duration; }
+  }
+  audio.addEventListener('loadedmetadata', syncDur);
+  audio.addEventListener('durationchange', syncDur);
+  audio.addEventListener('play', syncDur);
+  function songSec(){ return DUR ? DUR * 0.98 : 150; }   /* 整首歌读完一页；未知时长按 2 分半 */
+  function curY(){
+    var max = maxScroll();
+    if(max <= 0) return 0;
+    return Math.max(0, Math.min(max, max * Math.min(vt / songSec(), 1)));
+  }
+  function tick(){
+    var now = Date.now();
+    var dt = Math.min((now - lastT) / 1000, .5);
+    lastT = now;
+    var playing = !audio.paused && !audio.ended && audio.readyState > 1;
+    var at = audio.currentTime;
+    if(playing){
+      var d = at - lastAT;
+      if(d > 0 && d < 2){ vt += d; }        /* 只累积歌曲真实播放掉的时间，不跳到当前进度 */
+      lastAT = at;
+    }else if(at < 0.2){
+      vt += dt;                             /* 从没响过（被拦下）：按备用慢速走 */
+    }
+    /* 用户点暂停后（已经响过）：进度冻结，页面也停住 */
+    var max = maxScroll();
+    paintCtl();
+    if(gateOpen) return;                                  /* 还停在封面页，不滚动 */
+    if(!autoOn || now < holdUntil || max <= 1) return;   /* 暂停中 / 手动滑动让位 5 秒 */
+    if(rebasePending){
+      rebasePending = false;
+      window.__rebase = window.pageYOffset - curY();           /* 手动滑动后不跳回原处 */
+    }
+    var y = Math.max(0, Math.min(max, curY() + (window.__rebase || 0)));
+    if(Math.abs(y - window.pageYOffset) > 0.3){
+      window.scrollTo(0, y);
+      if(Math.abs(window.pageYOffset - y) > 0.3){
+        document.documentElement.scrollTop = y;                /* 兼容个别壳里 scrollTo 失效 */
+        document.body.scrollTop = y;
+      }
+    }
+  }
+  setInterval(tick, 40);
+  tick();
+
+  /* ===== 封面页：轻触进入，顺便把音乐解锁成有声播放 ===== */
+  var gate = document.getElementById('gate');
+  function enter(){
+    if(!gateOpen) return;
+    gateOpen = false;
+    gate.classList.add('out');
+    setTimeout(function(){ gate.style.display = 'none'; }, 760);
+    audio.muted = false; muted = false;      /* 手势内调用，浏览器允许出声 */
+    tryPlay();
+    vt = 0; lastAT = audio.currentTime;      /* 从歌词第一句开始走 */
+    window.__rebase = 0;
+    autoOn = true; holdUntil = 0; rebasePending = true;
+    paintCtl();
+    setTimeout(function(){ window.scrollTo(0, 0); }, 30);
+  }
+  gate.addEventListener('click', enter);
+  gate.addEventListener('keydown', function(e){
+    if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); enter(); }
+  });
+  render();
+})();
+</script>
+<!-- ===== 微信自定义分享（需填入公众号 appId 与后端签名后生效） =====
+     若你有已认证公众号+已备案域名，把下面三项填好并在 <head> 引入
+     https://res.wx.qq.com/open/js/jweixin-1.6.0.js，即可完全自定义
+     转发卡片的标题、描述与缩略图。未填则微信按上面的 og 标签自动抓取。 -->
+<script>
+window.WX_SHARE = window.WX_SHARE || null; /* 形如 {appId:'', timestamp:0, nonceStr:'', signature:''} */
+(function(){
+  if(!window.WX_SHARE || typeof wx === 'undefined') return;
+  var share = {
+    title: '忠台渔歌 · 庆丰版',
+    desc: '江北水乡好风光，一支渔歌唱丰收。诚挚邀请您点开收听。',
+    link: location.href.split('#')[0],
+    imgUrl: 'https://media.doubao.com/space/api/box/stream/download/all_by_mount_point/YDNgbPlPOoF8Jixz47McjZDqnXd'
+  };
+  wx.config({debug:false, appId:window.WX_SHARE.appId, timestamp:window.WX_SHARE.timestamp,
+             nonceStr:window.WX_SHARE.nonceStr, signature:window.WX_SHARE.signature,
+             jsApiList:['updateAppMessageShareData','updateTimelineShareData']});
+  wx.ready(function(){
+    wx.updateAppMessageShareData(share);
+    wx.updateTimelineShareData({title:share.title, link:share.link, imgUrl:share.imgUrl});
+  });
+})();
+</script>
+
+</body>
+</html>
